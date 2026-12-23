@@ -14,7 +14,6 @@
 - [Getting Started](#-getting-started)
 - [API Endpoints](#-api-endpoints)
 - [Screenshots](#-screenshots)
-- [License](#-license)
 
 ---
 
@@ -344,11 +343,6 @@ Authorization: Bearer <token>
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
 
 <div align="center">
   <p>Built with ❤️ using React, Node.js, and MongoDB</p>
