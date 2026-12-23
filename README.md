@@ -7,7 +7,6 @@
 ## 📋 Table of Contents
 
 - [🚀 Live Demo](#-live-demo)
-- [🎥 Video Presentations](#-video-presentations)
 - [Overview](#-overview)
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
