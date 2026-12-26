@@ -6,7 +6,6 @@
 
 ## 📋 Table of Contents
 
-- [🚀 Live Demo](#-live-demo)
 - [Overview](#-overview)
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
@@ -17,15 +16,6 @@
 
 ---
 
-## 🚀 Live Demo
-
-You can access the live application here:  
-**[NutriTrack Live on Vercel](https://nutri-track-zeta-five.vercel.app)**
-
----
-
-
----
 
 ---
 
